@@ -32,9 +32,8 @@ wire      clk_20m        ;
 
   assign crystal_clk_in = crystal_clk_o; 
 
-`ifdef FPGA
 
-`ifdef    FOR_FPGA_SIM
+`ifdef    FPGA_SIM
 
   clk_wiz_1 clk_wiz_1_inst
    (
@@ -153,9 +152,6 @@ wire      clk_20m        ;
    ); 
  
 
-
-
-`endif
 
 `endif
 
