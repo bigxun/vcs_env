@@ -1,4 +1,4 @@
 1、该环境是用于vcs编译和仿真的demo环境
 2、可支持xilinx IP库，用于FPGA环境的仿真，IP库需要先用vcs完成编译
-3、用vivado生成vcs可用IP库的时候，编译命令中需要添加-no_systemc_compile，用于绕过systemc的编译，否则会报错
+3、用vivado工具生成vcs可用IP库的时候，编译命令中需要添加-no_systemc_compile，用于绕过systemc的编译，否则会报错
    如果添加了-no_systemc_compile命令之后报出vcs_mx相关的错误，同样的编译命令再次执行一次就好了
